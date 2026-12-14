@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://quemcuidadequemensina.com.br/sitemap.xml
